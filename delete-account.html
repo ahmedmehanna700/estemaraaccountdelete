@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>حذف الحساب — تطبيق ديسكات</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    background: #0F172A;
+    color: #1F2937;
+    line-height: 1.9;
+    padding: 24px 16px;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  .card {
+    background: #FFFFFF;
+    border-radius: 16px;
+    padding: 28px 24px;
+    margin-bottom: 18px;
+  }
+  h1 { font-size: 26px; color: #0F172A; margin-bottom: 4px; }
+  .sub { color: #64748B; font-size: 14px; margin-bottom: 18px; }
+  h2 { font-size: 18px; color: #0F172A; margin: 18px 0 8px; }
+  p, li { font-size: 15px; }
+  ol, ul { padding-right: 22px; margin: 8px 0; }
+  li { margin-bottom: 6px; }
+  .warn {
+    background: #FEF2F2;
+    border: 1px solid #FCA5A5;
+    border-radius: 12px;
+    padding: 14px 16px;
+    margin: 14px 0;
+  }
+  .warn strong { color: #B91C1C; }
+  .note {
+    background: #FFFBEB;
+    border: 1px solid #FDE68A;
+    border-radius: 12px;
+    padding: 12px 16px;
+    margin: 12px 0;
+    font-size: 14px;
+  }
+  .email {
+    direction: ltr;
+    display: inline-block;
+    background: #F1F5F9;
+    border-radius: 8px;
+    padding: 2px 10px;
+    font-weight: bold;
+    color: #0F172A;
+  }
+  footer { text-align: center; color: #94A3B8; font-size: 13px; padding-top: 8px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="card">
+    <h1>حذف الحساب — تطبيق ديسكات</h1>
+    <div class="sub">اسم التطبيق: ديسكات — المطور: NG-AI-APPS</div>
+
+    <h2>كيف تحذف حسابك من داخل التطبيق (الطريقة الأساسية)</h2>
+    <ol>
+      <li>افتح تطبيق ديسكات وسجّل الدخول بحسابك.</li>
+      <li>افتح شاشة الاشتراك (PRO) ثم اضغط زر «حسابي».</li>
+      <li>اضغط «حذف الحساب» في أسفل الصفحة.</li>
+      <li>اقرأ رسالة التأكيد ثم اضغط «حذف الحساب نهائيًا».</li>
+      <li>إذا طلب التطبيق تأكيد هويتك (كلمة المرور لحسابات البريد، أو إعادة اختيار حساب جوجل) أكّدها لتتم عملية الحذف.</li>
+    </ol>
+
+    <h2>إذا لم تستطع الحذف من التطبيق: الطلب بالإيميل</h2>
+    <p>أرسل رسالة إلى بريد الدعم: <span class="email">ngaiapps@gmail.com</span></p>
+    <p>مهم جدًا: أرسل الطلب من <strong>نفس البريد الإلكتروني المسجل داخل التطبيق</strong> حتى نتمكن من التحقق من ملكية الحساب وحذفه.</p>
+
+    <h2>البيانات التي تُحذف فعليًا عند حذف الحساب</h2>
+    <ul>
+      <li>وثيقة حسابك في قاعدة بيانات Firestore (المدارس المسجلة، حالة الاشتراك المحفوظة وتاريخ انتهائه، وسجلات المدارس الإضافية المرتبطة بحسابك).</li>
+      <li>حساب تسجيل الدخول الخاص بك في Firebase Auth (بريد جوجل أو البريد وكلمة المرور).</li>
+      <li>سجلات الشراء المرتبطة بحسابك (سجل رمز الاشتراك وسجلات المدارس الإضافية).</li>
+    </ul>
+    <div class="note">البيانات المحلية المخزنة على جهازك (المدارس المسجلة محليًا وإعدادات التطبيق) تُمسح من داخل التطبيق عند الحذف، ولا يصل المطوّر إليها أصلًا.</div>
+
+    <div class="warn">
+      <strong>تنبيه مهم: حذف الحساب لا يلغي اشتراك Google Play تلقائيًا.</strong>
+      إذا كنت مشتركًا وتريد إيقاف التجديد التلقائي، ألغِ الاشتراك بنفسك من تطبيق Google Play:
+      Play Store ← الحساب ← المدفوعات والاشتراكات ← الاشتراكات ← ديسكات ← إلغاء.
+    </div>
+
+    <h2>أسئلة شائعة</h2>
+    <p><strong>هل حذف التطبيق من الهاتف يحذف الحساب؟</strong> لا — حذف التطبيق يحذف بياناته من الجهاز فقط، والحساب يبقى في السحابة. للحذف الفعلي استخدم الخطوات أعلاه.</p>
+    <p><strong>هل يمكنني إنشاء حساب جديد بعد الحذف؟</strong> نعم، يمكنك تسجيل الدخول وإنشاء حساب جديد بنفس البريد بعد الحذف، لكن لن تُستعاد بيانات الحساب المحذوف.</p>
+  </div>
+  <footer>ديسكات — صفحة حذف الحساب</footer>
+</div>
+</body>
+</html>
